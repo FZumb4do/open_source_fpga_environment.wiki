@@ -51,5 +51,5 @@ Si tienen alguna duda o necesitan asistencia, no duden en contactar al asistente
 1. [Instalación de las herramientas](https://github.com/FZumb4do/open_source_fpga_environment/wiki/Instalaci%C3%B3n-de-las-herramientas)
 
 ## Ultima actualización:
-- Felipe Zumbado
-- 07-08-2025.
+- David Medina
+- 29-07-2024.
