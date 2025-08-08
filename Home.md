@@ -16,7 +16,7 @@ Este tutorial está dividido en varias secciones. Se recomienda seguir las secci
 
 2. [Uso del toolchain para diseño en FPGA](https://github.com/FZumb4do/open_source_fpga_environment/wiki/Uso-del-toolchain-para-dise%C3%B1o-en-FPGA)
 
-3. [Primer diseño, desde el RTL hasta el bitstream](https://github.com/FZumb4do/open_source_fpga_environment/blob/main/3.-Primer-dise%C3%B1o%2C-desde-el-RTL-hasta-el-bitstream.md)
+3. [Primer diseño, desde el RTL hasta el bitstream](https://github.com/FZumb4do/open_source_fpga_environment/wiki/Primer-dise%C3%B1o,-desde-el-RTL-hasta-el-bitstream)
 
 ## Requisitos
 
