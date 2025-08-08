@@ -14,7 +14,7 @@ Este tutorial está dividido en varias secciones. Se recomienda seguir las secci
 
 1. [Instalación de las herramientas](https://github.com/FZumb4do/open_source_fpga_environment/wiki/Instalaci%C3%B3n-de-las-herramientas)
 
-2. [Uso del toolchain para diseño en FPGA](https://github.com/FZumb4do/open_source_fpga_environment/blob/main/2.%20Uso%20del%20toolchain%20para%20dise%C3%B1o%20en%20FPGA.md)
+2. [Uso del toolchain para diseño en FPGA](https://github.com/FZumb4do/open_source_fpga_environment/wiki/Uso-del-toolchain-para-dise%C3%B1o-en-FPGA)
 
 3. [Primer diseño, desde el RTL hasta el bitstream](https://github.com/FZumb4do/open_source_fpga_environment/blob/main/3.-Primer-dise%C3%B1o%2C-desde-el-RTL-hasta-el-bitstream.md)
 
