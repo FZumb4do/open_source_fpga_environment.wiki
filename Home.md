@@ -50,6 +50,15 @@ Si tienen alguna duda o necesitan asistencia, no duden en contactar al asistente
 
 1. [Instalación de las herramientas](https://github.com/FZumb4do/open_source_fpga_environment/wiki/1.-Instalaci%C3%B3n-de-las-herramientas)
 
+## Que es una FPGA?
+
+Es una herramienta que nos permite construir circuitos lógicos, desde una compuerta lógica como lo es una and hasta un procesador o un microprocesador y más. Para entender como funciona una FPGA sirve entender de que está hecha.
+
+En un nivel muy general, las FPGA’s tienen CLB’s  (bloques logicos configurables), matrices de interconexión y bloques de entradas y salidas entre otras mas, por el momento es lo básico y necesario para darse una idea de como una FPGA puede modelar cualquier circuito lógico. Es decir, como uno puede ser todos.
+
+## Explicación de los componentes
+
+
 ## Ultima actualización:
 - David Medina
 - 29-07-2024.
