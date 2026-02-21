@@ -1,3 +1,27 @@
+## ¿Qué es una FPGA?
+
+Es una herramienta que nos permite construir circuitos lógicos, desde una compuerta lógica como una AND hasta un procesador o microprocesador, y más. Para entender cómo funciona una FPGA, es útil comprender de qué está hecha.
+En un nivel muy general, las FPGA tienen CLB (bloques lógicos configurables), matrices de interconexión y bloques de entradas y salidas, entre otros. Por el momento, esto es lo básico y necesario para darse una idea de cómo una FPGA puede modelar prácticamente cualquier circuito lógico.
+
+<p align="center">
+ <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@fd4d9942474de190a3104196a1c10ff358de2760/uploads/2026-02-21T23-27-26-278Z-bsbtu5zop.png" height="600">
+<figcaption>Figura 1: Arquitectura general de una FPGA tomada de [1].</figcaption>
+</p>
+
+## Explicación de los componentes
+
+###  CLB: De forma muy general, los bloques configurables de lógica están segmentados en dos partes: LUT y flip-flops tipo D, comúnmente. Existen millones de estos dentro del chip.
+* LUT (Look-Up Tables): Funcionan como tablas de verdad programables, lo que les permite implementar cualquier función lógica booleana. Están constituidas por celdas SRAM. Más adelante en el curso se entenderá cómo esta celda puede emular cualquier función lógica.
+* Flip-flops: Son elementos de memoria. Pueden mantener un bit, ya sea 0 o 1, durante un ciclo de reloj. Existen ciertas configuraciones que les permiten sostener este dato por más de un ciclo de reloj. Más adelante en el curso se estudiarán.
+
+###  Matrices de interconexión:
+Son las que permiten interconectar los CLB y distintos bloques de circuito. Son programables, lo que permite crear muchas combinaciones de rutas conforme lo necesitemos para nuestros circuitos.
+
+###  Bloques de entrada y salida (IOB):
+Permiten vincular el mundo externo con el chip. Están conectados a bancos de alimentación, lo que permite manejar una mayor corriente para la salida de señales. Tenga en cuenta que el chip no es una fuente de potencia, por lo que pueden manejar más corriente, pero siguen siendo de muy baja potencia. Es importante determinar cuándo usar un transistor como driver para circuitos que demanden mayor potencia.
+
+Tome en cuenta que se omitieron muchos detalles para lograr la mayor simplicidad en la explicación y así generar una idea básica de cómo opera la herramienta. Si desea expandir esta explicación y entender realmente el funcionamiento, descargue la hoja de datos y busque la sección de arquitectura de varias FPGA; puede usar documentación de Xilinx, Sipeed, etc.
+
 # Tutorial
 ## Herramientas de código abierto para diseño digital utilizando la FPGA TangNano9k.
 
@@ -50,29 +74,8 @@ Si tienen alguna duda o necesitan asistencia, no duden en contactar al asistente
 
 1. [Instalación de las herramientas](https://github.com/FZumb4do/open_source_fpga_environment/wiki/1.-Instalaci%C3%B3n-de-las-herramientas)
 
-## ¿Qué es una FPGA?
-
-Es una herramienta que nos permite construir circuitos lógicos, desde una compuerta lógica como una AND hasta un procesador o microprocesador, y más. Para entender cómo funciona una FPGA, es útil comprender de qué está hecha.
-En un nivel muy general, las FPGA tienen CLB (bloques lógicos configurables), matrices de interconexión y bloques de entradas y salidas, entre otros. Por el momento, esto es lo básico y necesario para darse una idea de cómo una FPGA puede modelar prácticamente cualquier circuito lógico.
-
-<p align="center">
- <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@fd4d9942474de190a3104196a1c10ff358de2760/uploads/2026-02-21T23-27-26-278Z-bsbtu5zop.png" height="600">
-</p>
-
-## Explicación de los componentes
-
-# CLB: De forma muy general, los bloques configurables de lógica están segmentados en dos partes: LUT y flip-flops tipo D, comúnmente. Existen millones de estos dentro del chip.
-* LUT (Look-Up Tables): Funcionan como tablas de verdad programables, lo que les permite implementar cualquier función lógica booleana. Están constituidas por celdas SRAM. Más adelante en el curso se entenderá cómo esta celda puede emular cualquier función lógica.
-* Flip-flops: Son elementos de memoria. Pueden mantener un bit, ya sea 0 o 1, durante un ciclo de reloj. Existen ciertas configuraciones que les permiten sostener este dato por más de un ciclo de reloj. Más adelante en el curso se estudiarán.
-
-# Bloques de entrada y salida (IOB):
-Permiten vincular el mundo externo con el chip. Están conectados a bancos de alimentación, lo que permite manejar una mayor corriente para la salida de señales. Tenga en cuenta que el chip no es una fuente de potencia, por lo que pueden manejar más corriente, pero siguen siendo de muy baja potencia. Es importante determinar cuándo usar un transistor como driver para circuitos que demanden mayor potencia.
-
-# Matrices de interconexión:
-Son las que permiten interconectar los CLB y distintos bloques de circuito. Son programables, lo que permite crear muchas combinaciones de rutas conforme lo necesitemos para nuestros circuitos.
-
-Tome en cuenta que se omitieron muchos detalles para lograr la mayor simplicidad en la explicación y así generar una idea básica de cómo opera la herramienta. Si desea expandir esta explicación y entender realmente el funcionamiento, descargue la hoja de datos y busque la sección de arquitectura de varias FPGA; puede usar documentación de Xilinx, Sipeed, etc.
-Pueden encontrar más información en las siguientes páginas.
+Referencias:
+* GASIM: El Simulador Gráfico de Arreglos de Compuertas para el Aprendizaje de Arquitectura de FPGAs - Scientific Figure on ResearchGate. Available from: https://www.researchgate.net/figure/FPGA-completo-usando-GASIM-mostrando-la-arquitectura-de-malla-Los-bloques-amarillos-son_fig2_337840920 [accessed 21 Feb 2026]
 
 
 ## Ultima actualización:
