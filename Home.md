@@ -1,6 +1,6 @@
 ## ¿Qué es una FPGA?
 
-Es una herramienta que nos permite construir circuitos lógicos, desde una compuerta lógica como una AND hasta un procesador o microprocesador, y más. Para entender cómo funciona una FPGA, es útil comprender de qué está hecha.
+Es una herramienta que nos permite construir circuitos lógicos, desde una compuerta lógica como una AND hasta un microprocesador, microcontrolador, y más. Para entender cómo funciona una FPGA, es útil comprender de qué está hecha.
 En un nivel muy general, las FPGA tienen CLB (bloques lógicos configurables), matrices de interconexión y bloques de entradas y salidas, entre otros. Por el momento, esto es lo básico y necesario para darse una idea de cómo una FPGA puede modelar prácticamente cualquier circuito lógico.
 
 <p align="center">
