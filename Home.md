@@ -23,7 +23,7 @@ En la imagen se observa que se puede configurar el CLB para usar el LUT, el flip
 </p>
 
 ###  Matrices de interconexión programable (PIA):
-Son las que permiten interconectar los CLB y distintos bloques de circuitos a lo interno de la FPGA, por ejemplo bloques ALU (Unidad aritmetica logica) y demas. Son programables, lo que permite crear muchas combinaciones de rutas conforme lo necesitemos para nuestros circuitos. 
+Son las que permiten interconectar los CLB y distintos bloques de circuitos a lo interno de la FPGA, por ejemplo bloques ALU (Unidad aritmética lógica) y demás. Son programables, lo que permite crear muchas combinaciones de rutas conforme lo necesitemos para nuestros circuitos. 
 
 En la imagen se observa, a la izquierda, la matriz de interconexiones; cada punto representa un circuito que permite seis conexiones. En la parte derecha de la imagen se observa una representación de este circuito, donde se reemplaza cada punto por un transistor. Si se cierra solo un paso, se pueden comprobar los seis posibles caminos.
 
