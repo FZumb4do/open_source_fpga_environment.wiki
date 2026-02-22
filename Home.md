@@ -17,6 +17,11 @@ En un nivel muy general, las FPGA tienen CLB (bloques lógicos configurables), m
 ###  Matrices de interconexión:
 Son las que permiten interconectar los CLB y distintos bloques de circuito. Son programables, lo que permite crear muchas combinaciones de rutas conforme lo necesitemos para nuestros circuitos.
 
+<p align="center">
+ <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@845c7ae4749892048ff9631f58d5a72778628690/uploads/2026-02-22T00-09-55-182Z-hfhytxe29.png" height="600">
+<figcaption>Figura 2: Dentro de una matriz de interconexión.
+</p>
+
 ###  Bloques de entrada y salida (IOB):
 Permiten vincular el mundo externo con el chip. Están conectados a bancos de alimentación, lo que permite manejar una mayor corriente para la salida de señales. Tenga en cuenta que el chip no es una fuente de potencia, por lo que pueden manejar más corriente, pero siguen siendo de muy baja potencia. Es importante determinar cuándo usar un transistor como driver para circuitos que demanden mayor potencia.
 
