@@ -16,7 +16,7 @@ De forma muy general, los bloques configurables de lógica están segmentados en
 * Flip-flops: Son elementos de memoria. Pueden mantener un bit, ya sea 0 o 1, durante un ciclo de reloj. Existen ciertas configuraciones que les permiten sostener este dato por más de un ciclo de reloj. Más adelante en el curso se estudiarán.
 
 <p align="center">
- <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@8237edc86093dc24e29384d13f1a2ccc5dbeebf1/uploads/2026-02-22T01-21-37-658Z-ew50mbj8n.png" width="300" height="200">
+ <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@8237edc86093dc24e29384d13f1a2ccc5dbeebf1/uploads/2026-02-22T01-21-37-658Z-ew50mbj8n.png" width="400" height="200">
 <figcaption>Figura 2: Dentro de una matriz de interconexión.
 </p>
 
@@ -24,7 +24,7 @@ De forma muy general, los bloques configurables de lógica están segmentados en
 Son las que permiten interconectar los CLB y distintos bloques de circuito. Son programables, lo que permite crear muchas combinaciones de rutas conforme lo necesitemos para nuestros circuitos.
 
 <p align="center">
- <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@845c7ae4749892048ff9631f58d5a72778628690/uploads/2026-02-22T00-09-55-182Z-hfhytxe29.png" width="200" height="200">
+ <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@845c7ae4749892048ff9631f58d5a72778628690/uploads/2026-02-22T00-09-55-182Z-hfhytxe29.png" width="400" height="300">
 <figcaption>Figura 2: Dentro de una matriz de interconexión.
 </p>
 
