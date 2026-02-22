@@ -4,8 +4,8 @@ Es una herramienta que nos permite construir circuitos lógicos, desde una compu
 En un nivel muy general, las FPGA tienen CLB (bloques lógicos configurables), matrices de interconexión y bloques de entradas y salidas, entre otros. Por el momento, esto es lo básico y necesario para darse una idea de cómo una FPGA puede modelar prácticamente cualquier circuito lógico.
 
 <p align="center">
- <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@fd4d9942474de190a3104196a1c10ff358de2760/uploads/2026-02-21T23-27-26-278Z-bsbtu5zop.png" height="600">
-<figcaption>Figura 1: Arquitectura general de una FPGA tomada de [1].</figcaption>
+ <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@054a900dbbc0febd40a51ea59ec1c713944821a6/uploads/2026-02-22T00-57-28-423Z-818gyb5ij.png" height="600">
+<figcaption>Figura 1: Arquitectura general de una FPGA
 </p>
 
 ## Explicación de los componentes
