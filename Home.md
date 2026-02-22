@@ -10,11 +10,12 @@ En un nivel muy general, las FPGA tienen CLB (bloques lógicos configurables), m
 
 ## Explicación de los componentes
 
-###  CLB: De forma muy general, los bloques configurables de lógica están segmentados en dos partes: LUT y flip-flops tipo D, comúnmente. Existen millones de estos dentro del chip.
+###  Bloque lógico configurable (CLB)
+De forma muy general, los bloques configurables de lógica están segmentados en dos partes: LUT y flip-flops tipo D, comúnmente. Existen millones de estos dentro del chip.
 * LUT (Look-Up Tables): Funcionan como tablas de verdad programables, lo que les permite implementar cualquier función lógica booleana. Están constituidas por celdas SRAM. Más adelante en el curso se entenderá cómo esta celda puede emular cualquier función lógica.
 * Flip-flops: Son elementos de memoria. Pueden mantener un bit, ya sea 0 o 1, durante un ciclo de reloj. Existen ciertas configuraciones que les permiten sostener este dato por más de un ciclo de reloj. Más adelante en el curso se estudiarán.
 
-###  Matrices de interconexión:
+###  Matrices de interconexión programable (PIA):
 Son las que permiten interconectar los CLB y distintos bloques de circuito. Son programables, lo que permite crear muchas combinaciones de rutas conforme lo necesitemos para nuestros circuitos.
 
 <p align="center">
