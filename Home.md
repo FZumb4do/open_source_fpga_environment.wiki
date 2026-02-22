@@ -18,7 +18,7 @@ En un nivel muy general, las FPGA tienen CLB (bloques lógicos configurables), m
 Son las que permiten interconectar los CLB y distintos bloques de circuito. Son programables, lo que permite crear muchas combinaciones de rutas conforme lo necesitemos para nuestros circuitos.
 
 <p align="center">
- <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@845c7ae4749892048ff9631f58d5a72778628690/uploads/2026-02-22T00-09-55-182Z-hfhytxe29.png" height="600">
+ <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@845c7ae4749892048ff9631f58d5a72778628690/uploads/2026-02-22T00-09-55-182Z-hfhytxe29.png" width="300" height="200">
 <figcaption>Figura 2: Dentro de una matriz de interconexión.
 </p>
 
