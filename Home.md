@@ -1,7 +1,10 @@
+El diseño lógico no se constituye de muchos componentes; ciertamente hay una gran cantidad de circuitos; sin embargo, todos son arreglos de piezas básicas. Para desarrollar el diseño de circuitos lógicos, usted debe entender las piezas fundamentales, que son la lógica combinacional (compuertas lógicas y arreglos de ellas), los multiplexores (muxes), los decodificadores y los flip-flops. Por lo tanto, usted puede pensar en circuitos si entiende cómo funciona cada una de estas piezas fundamentales. Recuerde que nosotros usamos descripciones de hardware (HDL), no código de alto nivel.
+
 ## ¿Qué es una FPGA?
 
-Es una herramienta que nos permite construir circuitos lógicos, desde una compuerta lógica como una AND hasta un microprocesador, microcontrolador, y más. Para entender cómo funciona una FPGA, es útil comprender de qué está hecha.
-En un nivel muy general, las FPGA tienen CLB (bloques lógicos configurables), matrices de interconexión y bloques de entradas y salidas, entre otros. Por el momento, esto es lo básico y necesario para darse una idea de cómo una FPGA puede modelar prácticamente cualquier circuito lógico.
+Es una herramienta que nos permite construir circuitos lógicos, desde una compuerta lógica como una AND hasta un microprocesador, microcontrolador y más. Básicamente, la FPGA tiene todas las piezas fundamentales, es decir, lógica combinacional, multiplexores (muxes), decodificadores y flip-flops, y millones de cada una. Esto le permite construir prácticamente cualquier circuito, porque, reiterando, todos los circuitos son distintas combinaciones de estas piezas fundamentales.
+
+Para entender cómo funciona una FPGA, es útil comprender de qué está hecha. En un nivel muy general, las FPGA tienen CLB (bloques lógicos configurables), matrices de interconexión y bloques de entradas y salidas, entre otros. Por el momento, esto es lo básico y necesario para darse una idea de cómo una FPGA puede modelar prácticamente cualquier circuito lógico.
 
 <p align="center">
  <img src="https://cdn.jsdelivr.net/gh/free-whiteboard-online/Free-Erasorio-Alternative-for-Collaborative-Design@054a900dbbc0febd40a51ea59ec1c713944821a6/uploads/2026-02-22T00-57-28-423Z-818gyb5ij.png" height="600">
