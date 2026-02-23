@@ -1,4 +1,4 @@
-El diseño lógico no se constituye de muchos componentes; ciertamente hay una gran cantidad de circuitos; sin embargo, todos son arreglos de piezas básicas. Para desarrollar el diseño de circuitos lógicos, usted debe entender las piezas fundamentales, que son la lógica combinacional (compuertas lógicas y arreglos de ellas), los multiplexores (muxes), los decodificadores y los flip-flops. Por lo tanto, usted puede pensar en circuitos si entiende cómo funciona cada una de estas piezas fundamentales. Recuerde que nosotros usamos descripciones de hardware (HDL), no código de alto nivel.
+En el mundo digital hay una gran cantidad de circuitos; sin embargo, todos son arreglos de piezas básicas. Para desarrollar el diseño de circuitos lógicos, usted debe entender las piezas fundamentales, que son la lógica combinacional (compuertas lógicas y arreglos de ellas), los multiplexores (muxes), los decodificadores y los flip-flops. Por lo tanto, usted puede pensar en circuitos si entiende cómo funciona cada una de estas piezas fundamentales. Recuerde que nosotros usamos descripciones de hardware (HDL), no código de alto nivel.
 
 ## ¿Qué es una FPGA?
 
