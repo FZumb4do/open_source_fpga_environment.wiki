@@ -15,7 +15,7 @@ Para entender cómo funciona una FPGA, es útil comprender de qué está hecha. 
 
 ###  Bloque lógico configurable (CLB)
 De forma muy general, los bloques configurables de lógica están segmentados en dos partes: LUT y flip-flops tipo D, comúnmente. Existen millones de estos dentro del chip.
-* LUT (Look-Up Tables): Funcionan como tablas de verdad programables, lo que les permite implementar cualquier función lógica booleana. Están constituidas por celdas SRAM. Más adelante en el curso se entenderá cómo esta celda puede emular cualquier función lógica. En las LUT se pueden implementar muxes,decos y logica combinacional.
+* LUT (Look-Up Tables): Funcionan como tablas de verdad programables, lo que les permite implementar cualquier función lógica booleana. Están constituidas por celdas SRAM. Más adelante en el curso se entenderá cómo esta celda puede emular cualquier función lógica. En las LUT se pueden implementar muxes,decos y lógica combinacional.
 * Flip-flops: Son elementos de memoria. Pueden mantener un bit, ya sea 0 o 1, durante un ciclo de reloj. Existen ciertas configuraciones que les permiten sostener este dato por más de un ciclo de reloj. Más adelante en el curso se estudiarán.
 
 En la imagen se observa que se puede configurar el CLB para usar el LUT, el flip-flop o ambos, gracias a los multiplexores. Las señales de control de los multiplexores son propias del diseño de cada fabricante; recuerde que esta es solo una representación básica para entender cómo operan estos bloques.
