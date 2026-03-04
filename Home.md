@@ -60,6 +60,10 @@ Este tutorial está dividido en varias secciones. Se recomienda seguir las secci
 
 3. [Primer diseño, desde el RTL hasta el bitstream](https://github.com/FZumb4do/open_source_fpga_environment/wiki/3.-Primer-dise%C3%B1o,-desde-el-RTL-hasta-el-bitstream)
 
+4. [Primer diseño combinacional](https://github.com/FZumb4do/open_source_fpga_environment/wiki/4.-Primer-dise%C3%B1o...-Display-7-segmentos)
+
+5. [Primer diseño secuencial](https://github.com/FZumb4do/open_source_fpga_environment/wiki/4.-Primer-dise%C3%B1o...-Display-7-segmentos)
+
 ## Requisitos
 
 Antes de comenzar, asegúrese de cumplir con los siguientes requisitos:
