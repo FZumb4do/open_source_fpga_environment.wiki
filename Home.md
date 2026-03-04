@@ -58,11 +58,11 @@ Este tutorial está dividido en varias secciones. Se recomienda seguir las secci
 
 2. [Uso del toolchain para diseño en FPGA](https://github.com/FZumb4do/open_source_fpga_environment/wiki/2.-Uso-del-toolchain-para-dise%C3%B1o-en-FPGA)
 
-3. [Primer diseño, desde el RTL hasta el bitstream](https://github.com/FZumb4do/open_source_fpga_environment/wiki/3.-Primer-dise%C3%B1o,-desde-el-RTL-hasta-el-bitstream)
+3. [Descarga de la plantilla](https://github.com/FZumb4do/open_source_fpga_environment/wiki/3.-Descarga-de-la-plantilla.)
 
-4. [Primer diseño combinacional](https://github.com/FZumb4do/open_source_fpga_environment/wiki/4.-Primer-dise%C3%B1o...-Display-7-segmentos)
+4. [Primer diseño... Display 7 segmentos](https://github.com/FZumb4do/open_source_fpga_environment/wiki/4.-Primer-dise%C3%B1o...-Display-7-segmentos)
 
-5. [Primer diseño secuencial](https://github.com/FZumb4do/open_source_fpga_environment/wiki/4.-Primer-dise%C3%B1o...-Display-7-segmentos)
+5. [Primer diseño, desde el RTL hasta el bitstream](https://github.com/FZumb4do/open_source_fpga_environment/wiki/5.-Primer-dise%C3%B1o-secuencial,-desde-el-RTL-hasta-el-bitstream)
 
 ## Requisitos
 
